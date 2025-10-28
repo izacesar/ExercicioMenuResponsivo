@@ -1,0 +1,158 @@
+*{ 
+  font-family: Arial, Helvetica, sans-serif; 
+  margin: 0; 
+  padding: 0; 
+} 
+
+:root {
+  /* light */
+  --color-light-1: #fff0f3;
+  --color-light-2: #ffccd5;
+  --color-light-3: #ffb3c1;
+  --color-light-4: #ff8fa3;
+  --color-light-5: #f4f4f4;
+
+  /* dark */
+  --color-dark-1: #e0b1cb;
+  --color-dark-2: #be95c4;
+  --color-dark-3: #9f86c0;
+  --color-dark-4: #5e548e;  
+  --color-dark-5: #231942;  
+
+
+  /* gradient */
+  --color-gradient-light: linear-gradient(
+    90deg,
+    var(--color-light-1),
+    var(--color-light-2)
+  );
+  --color-gradient-dark: linear-gradient(
+    90deg,
+    var(--color-dark-1),
+    var(--color-dark-2)
+  );
+}
+
+body{ 
+  background-color: var(--color-light-5) 
+} 
+
+header{ 
+  background-color: #ef87a4b4; 
+} 
+
+h1{ 
+  text-align: center; 
+  padding: 10px; 
+  color: #450920;
+} 
+
+menu{ 
+  display: none; 
+} 
+
+ul{ 
+  list-style-type: none; 
+} 
+
+a{ 
+  text-decoration: none; 
+  color: #fff; 
+  padding: 10px; 
+  display: block; 
+  text-align: center; 
+  border-top: 2px solid #f9dbbd; 
+  color: #450920; 
+} 
+
+a:hover{ 
+  background-color: #a53860; 
+} 
+
+#burguer{ 
+  color: #450920; 
+  background-color: #da627d; 
+  display: block; 
+  text-align: left; 
+  padding: 10px; 
+  cursor: pointer; 
+} 
+
+#burguer:hover{ 
+  background-color: #e68398; 
+  color: #f9dbbd; 
+}  
+
+#mode-icon {
+  font-size: 30px;
+  cursor: pointer;
+  color: #450920;
+  position: absolute;
+  right: 15px;
+  bottom: 10px;
+  rotate: 350deg;
+}
+
+main{ 
+  background-color: #ffe4dd; 
+  text-align: center; 
+  width: 80%; 
+  margin: auto; 
+  margin-top: 20px; 
+  border-radius: 10px; 
+  padding: 45px; 
+} 
+
+h2{ 
+  margin-bottom: 20px; 
+} 
+
+p{ 
+  text-align: center; 
+  text-indent: 20px; 
+} 
+
+.dark,.dark body {
+background-color: var(--color-dark-1);
+transition: background-color 0.5s ease;
+}
+
+.dark header {
+background-color: var(--color-dark-2);
+transition: background-color 0.5s ease;
+}
+
+.dark h1 {
+color: var(--color-dark-4);
+transition: color 0.5s ease;
+}
+
+.dark h2 {
+color: var(--color-dark-3);
+transition: color 0.5s ease;
+}
+
+.dark #mode-icon, .dark #burguer {
+color: var(--color-dark-5);
+}
+
+.dark main {
+background-color: var(--color-dark-4); 
+transition: background-color 0.5s ease;
+color: var(--color-dark-1);
+}
+
+.dark #itensMenu a {
+background-color: var(--color-dark-2); 
+color: var(--color-dark-5);
+border-top: 2px solid var(--color-dark-2);
+transition: all 0.5s ease;
+}
+
+.dark #itensMenu a:hover {
+background-color: var(--color-dark-1);
+}
+
+img{
+  height: 300px;
+}
